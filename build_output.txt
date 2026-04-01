@@ -1,0 +1,58 @@
+﻿
+> college-media-hub-frontend@1.0.0 build
+> vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+[32mΓ£ô[39m 0 modules transformed.
+node.exe : 
+[31mx[39m Build 
+failed in 11ms
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([31mx   
+ [39m Build faile    
+d in 11ms:String    
+) [], RemoteExce    
+ption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+[31merror during 
+build:
+[31mCould not 
+resolve entry module 
+"index.html".[31m
+    at 
+getRollupError (file:
+///C:/pravi/COLLAGE%2
+0HUB/frontend/node_mo
+dules/rollup/dist/es/
+shared/parseAst.js:40
+6:41)
+    at error (file://
+/C:/pravi/COLLAGE%20H
+UB/frontend/node_modu
+les/rollup/dist/es/sh
+ared/parseAst.js:402:
+42)
+    at ModuleLoader.l
+oadEntryModule (file:
+///C:/pravi/COLLAGE%2
+0HUB/frontend/node_mo
+dules/rollup/dist/es/
+shared/node-entry.js:
+21786:20)
+    at async 
+Promise.all (index 
+0)[39m
